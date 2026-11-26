@@ -182,7 +182,6 @@ O projeto demonstra as etapas de detecção, segmentação, pré-processamento e
 ## Referências
 
 - PALMA, Gustavo Ferreira. Aula 9 — Computação Gráfica e Processamento Digital de Imagens: Reconhecimento Óptico de Caracteres. UNISAL, 2026. Material e exemplos disponibilizados pelo professor.
-- [Documentação do OpenCV](https://docs.opencv.org/)
 - [Modelos Haar Cascade do OpenCV](https://github.com/opencv/opencv/tree/4.x/data/haarcascades)
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract)
 - [Pytesseract](https://github.com/madmaze/pytesseract)
