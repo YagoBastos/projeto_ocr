@@ -1,21 +1,20 @@
-imagem	texto	variante	formato_valido	segundos
-1.JPG	M4	inteira_psm8	False	3.388
-2.JPG	NEVICGS	faixa_psm8	False	3.098
-3.JPG	LYZ2218	faixa_otsu_psm8	True	3.508
-4.JPG	BOWN7	normalizada_psm8	False	3.460
-5.JPG	7	normalizada_psm8	False	1.910
-6.JPG	TYL3X75	votacao	True	3.219
-7.JPG	ST	otsu_psm8	False	2.161
-8.JPG	XHY6U29	votacao	True	3.582
-9.JPG	AGA4316	votacao	True	3.395
-10.JPG	PEU7E22	faixa_otsu_psm7	True	3.593
-11.JPG	MNL3U98	votacao	True	3.073
-12.JPG	JET7G88	faixa_otsu_psm7	True	3.463
-13.JPG	ABESE2	normalizada_psm8	False	1.833
-14.JPG	PHI8BHEG	isolados_psm8	False	3.333
-15.JPG	LTHY7E19	inteira_psm7	False	3.727
-16.JPG	TRK5055	votacao	True	3.450
-17.JPG	NZG3N77	faixa_otsu_psm7	True	3.167
-18.JPG	B	inteira_psm8	False	2.092
-19.JPG	ESI4193	votacao	True	3.278
-20.JPG	B	normalizada_psm8	False	1.728
+1.JPG | ALEFRETSS
+2.JPG | NEV1CG8
+3.JPG | LYZ2Z18
+4.JPG | QOW9N47
+5.JPG | FALHA_DE_RECONHECIMENTO
+6.JPG | TYL3X75
+7.JPG | GX27325
+8.JPG | XHY6U29
+9.JPG | AGA4JI16
+10.JPG | PBU7G22
+11.JPG | MNU3U98
+12.JPG | JET7G88
+13.JPG | ABPSASS
+14.JPG | PHISHGG
+15.JPG | THY7E19
+16.JPG | UHK5055
+17.JPG | NZQ3M77
+18.JPG | FALHA_DE_RECONHECIMENTO
+19.JPG | ESI4193
+20.JPG | TEG2AD4

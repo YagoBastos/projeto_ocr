@@ -1,4 +1,4 @@
-opencv-python
-numpy
-pytesseract
-easyocr
+opencv-python-headless>=4.8,<5
+numpy>=1.24
+pytesseract>=0.3.10
+easyocr==1.7.2
