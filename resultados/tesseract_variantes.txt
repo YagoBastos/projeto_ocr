@@ -1,0 +1,61 @@
+imagem	variante	texto	confianca
+1.JPG	cinza		0.000
+1.JPG	otsu		0.000
+1.JPG	adaptativo		0.000
+2.JPG	cinza	NEVACG8	0.000
+2.JPG	otsu	NEVACG8	0.000
+2.JPG	adaptativo	NEVICES	0.000
+3.JPG	cinza	AYZ2Z18	0.000
+3.JPG	otsu	AYZ2Z18	0.000
+3.JPG	adaptativo	AYZ2Z48I	0.000
+4.JPG	cinza		0.000
+4.JPG	otsu		0.000
+4.JPG	adaptativo		0.000
+5.JPG	cinza		0.000
+5.JPG	otsu		0.000
+5.JPG	adaptativo		0.000
+6.JPG	cinza		0.000
+6.JPG	otsu		0.000
+6.JPG	adaptativo		0.000
+7.JPG	cinza		0.000
+7.JPG	otsu		0.000
+7.JPG	adaptativo		0.000
+8.JPG	cinza	YHVALIION	0.000
+8.JPG	otsu	YUVALIO	0.000
+8.JPG	adaptativo		0.000
+9.JPG	cinza	AOA4I16	0.000
+9.JPG	otsu	A0A4J16	0.000
+9.JPG	adaptativo	AQKLI76	0.000
+10.JPG	cinza	PBU7G22	0.000
+10.JPG	otsu	PDU7G22	0.000
+10.JPG	adaptativo		0.000
+11.JPG	cinza	MNTZ1100I	0.000
+11.JPG	otsu	MATZ1100	0.000
+11.JPG	adaptativo		0.000
+12.JPG	cinza	JET7G88I	0.000
+12.JPG	otsu	JET7G88J	0.000
+12.JPG	adaptativo		0.000
+13.JPG	cinza		0.000
+13.JPG	otsu		0.000
+13.JPG	adaptativo		0.000
+14.JPG	cinza		0.000
+14.JPG	otsu		0.000
+14.JPG	adaptativo		0.000
+15.JPG	cinza		0.000
+15.JPG	otsu		0.000
+15.JPG	adaptativo		0.000
+16.JPG	cinza	THKS055I	0.000
+16.JPG	otsu	THK5055	0.000
+16.JPG	adaptativo	HAYES	0.000
+17.JPG	cinza	NZQ3H77	0.000
+17.JPG	otsu	NZQ3H77	0.000
+17.JPG	adaptativo		0.000
+18.JPG	cinza	WE	0.210
+18.JPG	otsu	1	0.000
+18.JPG	adaptativo		0.000
+19.JPG	cinza	ESIG193J	0.000
+19.JPG	otsu	ESI4193	0.000
+19.JPG	adaptativo		0.000
+20.JPG	cinza		0.000
+20.JPG	otsu		0.000
+20.JPG	adaptativo		0.000
